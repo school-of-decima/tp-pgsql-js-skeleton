@@ -1,7 +1,7 @@
 const {exit} = require('process');
 const {Client} = require("pg");
 const colors = require('colors');
-require('dotenv').config();
+require('dotenv').config({ quiet: true });
 
 (async () => {
     const client = new Client({connectionString: process.env.PG_URL});
